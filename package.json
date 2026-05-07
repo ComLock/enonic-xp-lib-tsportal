@@ -20,6 +20,7 @@
     "@enonic-types/lib-scheduler": "^7.16.1",
     "@enonic-types/lib-task": "^7.16.1",
     "@enonic-types/lib-value": "^7.16.1",
+    "@enonic-types/lib-vhost": "^7.16.3",
     "@enonic-types/lib-websocket": "^7.16.1",
     "@eslint/js": "^9.39.1",
     "@swc/core": "^1.15.3",
@@ -45,5 +46,8 @@
     "cov": "jest --no-cache --coverage",
     "lint": "eslint --cache",
     "test": "jest --no-cache"
+  },
+  "dependencies": {
+    "@enonic/js-utils": "^1.9.0"
   }
 }

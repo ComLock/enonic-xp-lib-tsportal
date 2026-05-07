@@ -36,7 +36,8 @@ export default tseslint.config(
         {
           "argsIgnorePattern": "^_"
         }
-      ]
+      ],
+      '@typescript-eslint/ban-ts-comment': "off"
     }
   }
 
